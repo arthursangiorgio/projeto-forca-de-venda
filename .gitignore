@@ -1,0 +1,10 @@
+backend/node_modules/
+frontend/node_modules/
+backend/dist/
+frontend/dist/
+backend/.env
+backend-dev.log
+frontend/backend-dev.log
+frontend/frontend-dev.log
+*.log
+*.tsbuildinfo
